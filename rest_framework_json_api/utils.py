@@ -136,8 +136,7 @@ def format_resource_type(value, format_type=None, pluralize=None):
         pluralize = json_api_settings.PLURALIZE_TYPES
 
     if format_type:
-        # format_type will never be None here so we can use format_value
-        value = format_value(value, format_type)
+        pass
 
     return inflection.pluralize(value) if pluralize else value
 
